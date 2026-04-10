@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "discord.js": "^14.26.2"
+  },
+  "name": "bo2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "vc検出.js",
+  "devDependencies": {},
+  "scripts": {
+    "start": "node vc検出.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
